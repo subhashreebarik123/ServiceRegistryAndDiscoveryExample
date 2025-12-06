@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: ServiceA
+server:
+  port: 8081
